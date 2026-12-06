@@ -19,9 +19,7 @@ Website: [diamondmarkdown.com](https://www.diamondmarkdown.com)
 ![Diamond with a project note open: the Markdown on the left, the same note rendered on the right, and beside them the notes that link to it, its outline, tags and properties.](docs/pictures/editor-and-preview.png)
 
 **Status:** in development. There are no packaged releases yet, so you build
-it from source. `desktop-rewrite` is the default branch for the native
-desktop app; `main` and tag `v1.0.0-rc.4` preserve the project's earlier web
-app.
+it from source.
 
 ## Try it
 

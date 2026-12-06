@@ -379,9 +379,6 @@ of size:
 
 ## Open decisions
 
-- **Merging into `main`.** `desktop-rewrite` is the default branch on
-  GitHub. `main` still holds the earlier web app (also preserved at tag
-  `v1.0.0-rc.4`) until `desktop-rewrite` is merged into it.
 - **The name on screen.** The app is called Diamond. The window title and
   the settings folder still say "Diamond Markdown", as the repository does.
 - **Sync.** Git is built. Whether anything else is offered beside it is not
