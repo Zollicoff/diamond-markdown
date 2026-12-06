@@ -347,7 +347,7 @@ draws the real views off screen, by the same code that draws them on
 screen, and saves a picture of each: the editor with its preview in dark and
 in light, a board, the task list, the graph, a canvas, the calendar, a query
 and the command palette. It needs no display and no permission to record the
-screen. `docs/pictures/` holds the one the README shows.
+screen. `docs/pictures/` holds the screenshot and mark the README shows.
 
 The window has also been looked at on a display on macOS, in both
 appearances, for each view. On Linux the app compiles and its tests pass in
@@ -379,9 +379,9 @@ of size:
 
 ## Open decisions
 
-- **What `main` shows.** `main` still holds the earlier web app, whose last
-  version is also at tag `v1.0.0-rc.4`. This branch replaces it but has not
-  been merged, and `main` is still the branch GitHub shows first.
+- **Merging into `main`.** `desktop-rewrite` is the default branch on
+  GitHub. `main` still holds the earlier web app (also preserved at tag
+  `v1.0.0-rc.4`) until `desktop-rewrite` is merged into it.
 - **The name on screen.** The app is called Diamond. The window title and
   the settings folder still say "Diamond Markdown", as the repository does.
 - **Sync.** Git is built. Whether anything else is offered beside it is not
